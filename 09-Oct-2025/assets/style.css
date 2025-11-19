@@ -1,0 +1,215 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    background: #f2f2f2;
+}
+
+.root{
+    width: 100%;
+}
+
+.root .todo-form{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.root .todo-form .form-container{
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    width: 400px;
+}
+
+.root .todo-form .form-container h2{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+.root .todo-form .form-container .form-control{
+    margin-bottom: 15px;
+}
+
+.root .todo-form .form-container .form-control label{
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+    font-weight: 500;
+}
+
+.root .todo-form .form-container .form-control input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+.root .todo-form .form-container .form-control input:focus{
+    border-color: #007BFF;
+    outline: none;
+}
+
+.root .todo-form .form-container button{
+    width: 100%;
+    padding: 10px;
+    background: #007BFF;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.root .todo-form .form-container button:hover{
+    background: #0056b3;
+}
+
+.root .todo-form .form-container .select-box{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    background: #fff;
+    color: #333;
+}
+
+.root .todo-list{
+    margin-top: 30px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* here started the table css of todo list */
+.root .todo-list table{
+    width: 70%;
+    border-collapse: collapse;
+}
+
+.root .todo-list th,
+.root .todo-list td{
+    padding: 12px 15px;
+    border: 1px solid #eee;
+    text-align: left;
+}
+
+.root .todo-list th{
+    background: #f4f4f4;
+    font-weight: 600;
+}
+
+.root .todo-list tr:nth-child(even){
+    background: #f9f9f9;
+}
+
+.root .todo-list tr:hover{
+    background: #f1f1f1;
+}
+
+.root .todo-list .edit-button{
+    background: #4CAF50;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.root .todo-list .delete-button{
+    background: #ff4d4d;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.root .todo-list .delete-button:hover{
+    background: #cc0000;
+}
+
+
+/* confirmation dialogue css */
+
+/* .root .confirmation-dialogue{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+
+
+.confirmation-dialogue .dialogue-content{
+    background-color: #fff;
+    width: 400px;
+    padding: 20px;
+    border-radius: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 99;
+}
+
+.confirmation-dialogue .shadow{
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    background-color: #333;
+    opacity: 0.5;
+    z-index: 98;
+}
+
+
+
+.confirmation-dialogue .dialogue-content .title{
+    line-height: 1.5;
+    font-size: 20px;
+}
+
+.confirmation-dialogue .dialogue-content .message{
+    line-height: 1.5;
+    font-size: 16px;
+}
+
+.confirmation-dialogue .dialogue-content .actions {
+    margin-top: 20px;
+}
+
+.confirmation-dialogue .dialogue-content .actions .btn-yes{
+    padding: 10px 20px;
+    background-color: #cc0000;
+    color: #fff;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.confirmation-dialogue .dialogue-content .actions .btn-no{
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: #fff;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.none{
+    display: none;
+}

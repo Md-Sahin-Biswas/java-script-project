@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="input and Table.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+            <input type="text" placeholder="enter your name" id="name">
+            <input type="text" placeholder="enter your roll" id="roll">
+            <button onclick="chekResult()">chek<i class="fa-regular fa-circle-right"></i></button>
+          </div>
+          <br>
+          <table class="table">
+            <thead>
+              <th>sl</th>
+              <th>name</th>
+              <th>roll</th>
+              <th>option</th>
+              <th>Edit</th>
+            </thead>
+            <tbody id="body"></tbody>
+          </table>
+          <script>
+            const fakaArray = [];
+            const chekResult = () =>{
+              const name= document.getElementById("name");
+              const roll = document.getElementById('roll');
+                fakaArray.push({
+              name : name.value,
+              roll : roll.value
+            })
+             let html = '';
+            fakaArray.forEach((el,index)=> {
+              html += `<tr>
+                      <td>${index+1}</td>
+                       <td>${el.name}</td>
+                        <td>${el.roll}</td>
+                         <td><button onclick ="deleteData(${index})" >delet</button></td>
+                        </td>
+                        <td><button onclick ="editData(${index})">edit</button> </td>
+                          </tr>` ;
+                       })
+                       document.getElementById("body").innerHTML= html;
+                      //  name.value = 'a';
+                      //  roll.value = 'b';
+            }
+             const deleteData = (index) =>{
+               fakaArray.splice(index,1);
+                let html = '';
+            fakaArray.forEach((el,index)=> {
+              html += `<tr>
+                      <td>${index+1}</td>
+                       <td>${el.name}</td>
+                        <td>${el.roll}</td>
+                         <td><button onclick ="deleteData(${index})" >delete</button></td>
+                         <td><button onclick ="editData(${index})">edit</button> </td>
+                          
+                              </tr>` ;
+                       });
+                       document.getElementById("body").innerHTML= html;
+             }
+             const editData = (index)=>{
+             
+             document.getElementById("name").valu= name
+              document.getElementById("roll").valu= roll
+            
+             fakaArray.splice(index,1);
+                 let html = '';
+            fakaArray.forEach(( el,index)=> {
+              html += `<tr>
+                      <td>${index+1}</td>
+                       <td>${el.name}</td>
+                        <td>${el.roll}</td>
+                         <td><button onclick ="deleteData(${index})" >delete</button></td>
+                        <td><button onclick ="editData(${index})">edit</button> </td>
+                       </tr>` ;
+                       });
+
+                       document.getElementById("body").innerHTML= html;
+                      
+
+             }
+            </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+.manu ul{
+ text-align: center;
+ margin-top: 25px;
+}
+.manu li{
+    border: 2px;
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    margin: 0 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 0 10px #ddd;
+}
+.manu li.red{
+    background: #ff7675;
+}
+.manu li.green{
+    background-color:#00b894 ;
+}
+.manu li.blue{
+    background-color:#6c5ce7 ;
+}
+.manu li.yellow{
+    background-color:#fdcb6e ;
+}

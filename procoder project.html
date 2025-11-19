@@ -1,0 +1,51 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="procoder project.css">
+ </head>
+ <body id="body">
+    <nav class="manu">
+       <ul>
+        <li class="red"> </li>
+        <li class="green"> </li>
+        <li class="blue"></li>
+        <li class="yellow"></li>
+       </ul>
+    </nav>
+ <script>
+    let body = document.getElementById('body');
+    let button = document.querySelectorAll('li');
+    // const redColor = document.querySelector('.red');
+    // redColor.addEventListener('click',function(){
+    //     body.style.backgroundColor= 'red'
+    // });
+    // const greenColor = document.querySelector('.green');
+    // greenColor.addEventListener('click',function(){
+    //     body.style.backgroundColor= 'green'
+    // });
+    button.forEach(function(value){
+     value.addEventListener ('click',function(){
+        let className = this.classList[0];
+        let color = '';
+        if(className === 'red'){
+            color ='#ff7675';
+        }
+        if(className  === 'green'){
+            color ='#00b894';
+        }
+         if(className=== 'blue'){
+            color ='#6c5ce7';
+        }
+         if(className=== 'yellow'){
+            color ='#fdcb6e';
+        }
+         body.style.backgroundColor = color;
+     })
+       
+    })
+ </script>
+ </body>
+ </html>

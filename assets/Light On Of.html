@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Light On Off</title>
+</head>
+<body>
+  <h2>Light On/Off</h2>
+  <img id="troggole" src="assets/lightoff.jpg" alt="" width="220px" height="250px">
+  <button id="button" onclick="changeLight()">click</button>
+
+   <script>
+    const lightImage = document.getElementById('troggole');
+    const onOff = document.getElementById('button');
+    let islighton = false;
+    const changeLight = ()=>{
+        if(islighton){
+           islighton = false;
+           lightImage.src = "assets/lightoff.jpg";
+          onOff.innerText='Light On'
+        }else{
+            islighton = true;
+            lightImage.src = 'assets/lighton.webp';
+            onOff.innerText = 'Light Off';
+        }
+    }
+   </script>
+</body>
+</html>

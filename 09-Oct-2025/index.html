@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>07-Oct-2025</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+
+    <div class="confirmation-dialogue none">
+        <div class="dialogue-content">
+            <h3 class="title">Confirmation Message</h3>
+            <p class="message">Are you sure you want to delete this todo?</p>
+            <div class="actions">
+                <button onclick="deleteTodo()" class="btn-yes">Yes</button>
+                <button class="btn-no">No</button>
+            </div>
+        </div>
+
+        <div class="shadow"></div>
+    </div>
+
+    <!-- creating a to-do list application -->
+    <div class="root">
+
+        <div class="todo-form">
+            <div class="form-container">
+                <h2>Add Todo</h2>
+                <form id="todo-form">
+                    <div class="form-control">
+                        <label for="todo-input">Task:</label>
+                        <input class="input" type="text" id="todo-input" placeholder="Enter a task">
+                    </div>
+                    <div class="form-control">
+                        <label for="category-input">Category:</label>
+                        <select class="select-box" id="category">
+                            <option value="work">Work</option>
+                            <option value="personal">Personal</option>
+                            <option value="shopping">Shopping</option>
+                            <option value="others">Others</option>
+                        </select>
+                    </div>
+                    <div class="form-control">
+                        <label for="todo-input">Expired At:</label>
+                        <input class="input" type="datetime-local" id="expired_at" placeholder="Enter a task">
+                    </div>
+
+                    <button type="submit" id="add-button">Add Task</button>
+                </form>
+            </div>
+
+        </div>
+
+        <div class="todo-list">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Task</th>
+                        <th>Category</th>
+                        <th>Expired At</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="todo-list">
+
+                </tbody>
+            </table>
+        </div>
+
+        <script src="assets/script.js">
+
+            //What is event
+            //An event is an action or occurrence that happens in the system you are programming, which the system tells you about so your code can respond to it. Events can be triggered by user actions (like clicks, key presses, mouse movements), system-generated events (like loading a page, resizing a window), or other sources.
+            // console.log("Hello, World!");
+
+            //Event Listener
+            // let div = document.getElementById("div");
+
+            // div.addEventListener("mouseenter", ()=>{
+            //     document.getElementById("content").innerText = "Mouse Entered";
+            //     div.style.backgroundColor = "green";
+            // });
+
+            // div.addEventListener("mouseleave", ()=>{
+            //     document.getElementById("content").innerText = "Mouse Left";
+            //     div.style.backgroundColor = "red";
+            // });
+
+            //Creating a To-Do List Application
+            // Step 1: Create the HTML structure
+
+
+
+        </script>
+</body>
+
+</html>

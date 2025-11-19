@@ -1,0 +1,116 @@
+/* body {
+      font-family: Arial, sans-serif;
+      background-color: #fafafa;
+      padding: 20px;
+    }
+.container{
+ margin-bottom: 20px;
+}
+.container input{
+    padding: 10px;
+    margin-right: 10px; */
+  /* border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor:context-menu;
+}
+.container input:hover{
+    background-color: aqua;
+    
+}
+.container button {
+  padding: 8px 15px;
+  background-color: #4CAF50;
+  color: white;
+  
+  border-radius: 4px;
+  cursor: pointer;
+}
+.container button:hover {
+  background-color: #200994;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #4CAF50;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Responsive for small screens */
+/*@media (max-width: 600px) { */
+  /* th, td {
+    font-size: 14px;
+    padding: 8px;
+  }
+  .container input, .container button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+} */
+ body{
+    font-family: sans-serif;
+    background-color: #fafafa;
+    padding: 20px;
+ }
+ .container{
+   margin-bottom: 20px;
+ }
+ .container input{
+     padding: 10px;
+     border-radius: 5px;
+     border: 1px solid #ccc;
+ }
+ .container button{
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-left: 20px;
+    background-color: #4CAF50;
+    border: none;
+    color: #fafafa;
+ }
+   .container button:hover{
+    background-color: black;
+    transition:1S;
+   }
+    table{
+        width: 100%;
+        border-collapse: collapse;
+        background-color: #fafafa;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1) ;
+       
+    }
+    th ,td{
+      text-align: center;
+      padding: 12px 10px;
+      border: 1px solid #ddd;
+
+    }
+    th{
+        background-color:  #4CAF50;
+        color: #fafafa;
+    }
+    tr:nth-child(even){
+        background-color: #ccc;
+    }
+    tr:hover{
+        background-color: antiquewhite;
+    }
+   
